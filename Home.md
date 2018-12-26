@@ -1,0 +1,1 @@
+[13.2.6 INSERT Syntax](13.2.6 INSERT Syntax)
